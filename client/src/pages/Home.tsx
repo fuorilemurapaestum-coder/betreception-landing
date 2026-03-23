@@ -248,7 +248,7 @@ export default function Home() {
             </span>
             <span
               className="text-sm font-medium hidden sm:inline"
-              style={{ fontFamily: "'Work Sans', sans-serif", color: "#3D4F2F", opacity: 0.6 }}
+              style={{ fontFamily: "'Work Sans', sans-serif", color: "#4a7c3f" }}
             >
               — Receptionist Digitale
             </span>
@@ -975,7 +975,7 @@ export default function Home() {
                 lineHeight: 1.15,
               }}
             >
-              Pronto in meno di un'ora.
+              Pronto in pochi giorni.
               <br />
               Pensiamo a tutto noi.
             </h2>

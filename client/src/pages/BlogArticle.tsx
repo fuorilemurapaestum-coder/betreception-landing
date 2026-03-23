@@ -210,7 +210,7 @@ export default function BlogArticle() {
               <span className="text-lg font-bold tracking-tight" style={{ fontFamily: "'Space Grotesk', sans-serif", color: "#3D4F2F" }}>
                 BET
               </span>
-              <span className="text-sm font-medium hidden sm:inline" style={{ fontFamily: "'Work Sans', sans-serif", color: "#3D4F2F", opacity: 0.6 }}>
+              <span className="text-sm font-medium hidden sm:inline" style={{ fontFamily: "'Work Sans', sans-serif", color: "#4a7c3f" }}>
                 — Receptionist Digitale
               </span>
             </div>

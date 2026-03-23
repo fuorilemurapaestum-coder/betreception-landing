@@ -75,7 +75,7 @@ export default function Lidi() {
               <span className="text-sm font-bold" style={{ color: "#3D4F2F", fontFamily: "'Space Grotesk', sans-serif" }}>
                 BET
               </span>
-              <span className="text-xs font-medium hidden sm:inline" style={{ color: "#3D4F2F", fontFamily: "'Work Sans', sans-serif", opacity: 0.6 }}>
+              <span className="text-xs font-medium hidden sm:inline" style={{ color: "#4a7c3f", fontFamily: "'Work Sans', sans-serif" }}>
                 — Receptionist Digitale
               </span>
             </span>
@@ -319,7 +319,7 @@ export default function Lidi() {
                 </thead>
                 <tbody>
                   {[
-                    ["Costo mensile", "Oltre 2.000€", "Solo 149€"],
+                    ["Costo mensile", "Oltre 2.000€", "Solo 99€"],
                     ["Orario", "8 ore/giorno", "24/7, 365 giorni"],
                     ["Clienti simultanei", "1 alla volta", "Illimitati"],
                     ["Lingue", "Solo italiano", "4 lingue"],
@@ -348,7 +348,7 @@ export default function Lidi() {
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 leading-tight" style={{ color: "#3D4F2F", fontFamily: "'Space Grotesk', sans-serif", lineHeight: 1.15 }}>
               A partire da<br />
-              <span className="text-5xl sm:text-6xl" style={{ color: "#C4603C" }}>149€</span>
+              <span className="text-5xl sm:text-6xl" style={{ color: "#C4603C" }}>99€</span>
               <span className="text-xl" style={{ color: "#5a6b4e" }}> /mese</span>
             </h2>
             <p className="text-base mb-4" style={{ color: "#5a6b4e", fontFamily: "'Work Sans', sans-serif" }}>
@@ -382,6 +382,67 @@ export default function Lidi() {
               </a>
             </div>
           </AnimatedSection>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-20 lg:py-28" style={{ background: "#EDE5D8" }}>
+        <div className="container max-w-3xl">
+          <AnimatedSection>
+            <p className="text-sm font-semibold uppercase tracking-widest mb-4 text-center" style={{ color: "#C4603C", fontFamily: "'Space Grotesk', sans-serif" }}>
+              Domande frequenti
+            </p>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-12 text-center leading-tight" style={{ color: "#3D4F2F", fontFamily: "'Space Grotesk', sans-serif", lineHeight: 1.15 }}>
+              Hai qualche dubbio?
+            </h2>
+          </AnimatedSection>
+          <div className="space-y-6">
+            {[
+              {
+                q: "Quanto costa?",
+                a: "Il servizio parte da 99\u20ac al mese. I primi due mesi sono gratuiti, cos\u00ec puoi valutare il receptionist con calma prima di decidere. Nessun obbligo: puoi cancellare in qualsiasi momento.",
+              },
+              {
+                q: "C'\u00e8 un periodo di prova?",
+                a: "S\u00ec, i primi due mesi sono completamente gratuiti. Usi il servizio, vedi i risultati, e poi decidi se continuare. Nessuna carta di credito richiesta per iniziare.",
+              },
+              {
+                q: "Devo cambiare il mio numero WhatsApp?",
+                a: "No. Il tuo WhatsApp personale resta come sempre. L'agente lavora su un numero dedicato separato.",
+              },
+              {
+                q: "I miei clienti capiranno che non \u00e8 una persona vera?",
+                a: "La maggior parte dei clienti non se ne accorge. Il receptionist risponde in modo naturale, con tono professionale e cortese. Molti clienti restano sorpresi dalla qualit\u00e0 del servizio.",
+              },
+              {
+                q: "Cosa succede se un cliente fa una richiesta particolare?",
+                a: "Il receptionist riconosce i suoi limiti e passa la conversazione a te con un riassunto completo. Tu ricevi un messaggio WhatsApp sul tuo telefono personale.",
+              },
+              {
+                q: "Quanto tempo serve per l'installazione?",
+                a: "Ci occupiamo noi di tutto. Ti chiediamo i dati della tua struttura e in pochi giorni il receptionist \u00e8 operativo.",
+              },
+              {
+                q: "Posso vedere le prenotazioni?",
+                a: "S\u00ec, hai un pannello di controllo accessibile dal telefono dove vedi tutte le prenotazioni in tempo reale.",
+              },
+              {
+                q: "Posso disattivare il servizio quando voglio?",
+                a: "S\u00ec, senza penali. L'abbonamento \u00e8 mensile e puoi sospenderlo o riattivarlo in qualsiasi momento.",
+              },
+            ].map((faq, i) => (
+              <AnimatedSection key={i}>
+                <div className="py-5" style={{ borderBottom: "1px solid rgba(61,79,47,0.12)" }}>
+                  <h3 className="text-base font-bold mb-2" style={{ color: "#3D4F2F", fontFamily: "'Space Grotesk', sans-serif" }}>
+                    {faq.q}
+                  </h3>
+                  <p className="text-sm" style={{ color: "#5a6b4e", fontFamily: "'Work Sans', sans-serif", lineHeight: 1.7 }}>
+                    {faq.a}
+                  </p>
+                </div>
+              </AnimatedSection>
+            ))}
+          </div>
         </div>
       </section>
 
