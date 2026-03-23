@@ -319,7 +319,7 @@ export default function Lidi() {
                 </thead>
                 <tbody>
                   {[
-                    ["Costo mensile", "Oltre 1.700€", "Solo 99€"],
+                    ["Costo mensile", "Oltre 2.000€", "Solo 149€"],
                     ["Orario", "8 ore/giorno", "24/7, 365 giorni"],
                     ["Clienti simultanei", "1 alla volta", "Illimitati"],
                     ["Lingue", "Solo italiano", "4 lingue"],
@@ -348,7 +348,7 @@ export default function Lidi() {
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 leading-tight" style={{ color: "#3D4F2F", fontFamily: "'Space Grotesk', sans-serif", lineHeight: 1.15 }}>
               A partire da<br />
-              <span className="text-5xl sm:text-6xl" style={{ color: "#C4603C" }}>99€</span>
+              <span className="text-5xl sm:text-6xl" style={{ color: "#C4603C" }}>149€</span>
               <span className="text-xl" style={{ color: "#5a6b4e" }}> /mese</span>
             </h2>
             <p className="text-base mb-4" style={{ color: "#5a6b4e", fontFamily: "'Work Sans', sans-serif" }}>

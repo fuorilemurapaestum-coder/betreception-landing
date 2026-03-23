@@ -897,7 +897,7 @@ export default function Home() {
                 </thead>
                 <tbody>
                   {[
-                    { label: "Costo mensile", old: "Oltre 1.700€", new: "Solo 99€", highlight: true },
+                    { label: "Costo mensile", old: "Oltre 2.000€", new: "Solo 149€", highlight: true },
                     { label: "Orario", old: "8 ore al giorno", new: "24/7, 365 giorni" },
                     { label: "Clienti simultanei", old: "1 alla volta", new: "Illimitati" },
                     { label: "Lingue", old: "Solo italiano", new: "4 lingue" },
@@ -975,9 +975,9 @@ export default function Home() {
                 lineHeight: 1.15,
               }}
             >
-              Pronto in pochi giorni.
+              Pronto in meno di un'ora.
               <br />
-              Chiavi in mano.
+              Pensiamo a tutto noi.
             </h2>
           </AnimatedSection>
 
@@ -1522,7 +1522,7 @@ export default function Home() {
             {[
               {
                 q: "Quanto costa?",
-                a: "Il servizio parte da 99\u20ac al mese. I primi due mesi sono gratuiti, cos\u00ec puoi valutare il receptionist con calma prima di decidere. Nessun obbligo: puoi cancellare in qualsiasi momento.",
+                a: "Il servizio parte da 149\u20ac al mese. I primi due mesi sono gratuiti, cos\u00ec puoi valutare il receptionist con calma prima di decidere. Nessun obbligo: puoi cancellare in qualsiasi momento.",
               },
               {
                 q: "C'\u00e8 un periodo di prova?",
@@ -1530,27 +1530,27 @@ export default function Home() {
               },
               {
                 q: "Devo cambiare il mio numero WhatsApp?",
-                a: "Assolutamente no. Il receptionist usa una SIM dedicata, un numero separato. Il tuo WhatsApp personale resta esattamente come prima.",
+                a: "No. Il tuo WhatsApp personale resta come sempre. L'agente lavora su un numero dedicato separato.",
               },
               {
                 q: "I miei clienti capiranno che non \u00e8 una persona vera?",
-                a: "Il receptionist conversa in modo naturale, con educazione e professionalit\u00e0. Usa il \"Lei\", saluta in base all'orario, gestisce richieste complesse. La maggior parte dei clienti non nota la differenza.",
+                a: "La maggior parte dei clienti non se ne accorge. Il receptionist risponde in modo naturale, con tono professionale e cortese. Molti clienti restano sorpresi dalla qualit\u00e0 del servizio.",
               },
               {
-                q: "Cosa succede se un cliente ha una richiesta particolare?",
-                a: "Per richieste speciali (feste, allergie, eventi), il receptionist ti avvisa immediatamente con una notifica sul tuo WhatsApp personale. Decidi tu come gestire la situazione.",
+                q: "Cosa succede se un cliente fa una richiesta particolare?",
+                a: "Il receptionist riconosce i suoi limiti e passa la conversazione a te con un riassunto completo. Tu ricevi un messaggio WhatsApp sul tuo telefono personale.",
               },
               {
-                q: "Quanto tempo ci vuole per l'installazione?",
-                a: "Ci occupiamo noi di tutto. Ti chiediamo i dati della tua struttura (tavoli, orari, prezzi) e in pochi giorni il receptionist \u00e8 operativo. Serve solo una SIM dedicata.",
+                q: "Quanto tempo serve per l'installazione?",
+                a: "Meno di un'ora. Veniamo noi, configuriamo tutto sulla tua struttura e ti lasciamo il sistema pronto all'uso.",
               },
               {
-                q: "Posso controllare le prenotazioni?",
-                a: "Certo. Hai un pannello gestionale (dashboard) accessibile da qualsiasi dispositivo: il tuo computer, il tablet alla cassa, o il monitor del lido. Vedi tutte le prenotazioni in tempo reale, senza scaricare nessuna app.",
+                q: "Posso vedere le prenotazioni?",
+                a: "S\u00ec, hai un pannello di controllo accessibile dal telefono dove vedi tutte le prenotazioni in tempo reale.",
               },
               {
-                q: "Posso cancellare quando voglio?",
-                a: "S\u00ec, senza vincoli. Non ci sono contratti a lungo termine n\u00e9 penali di uscita. Se decidi che il servizio non fa per te, puoi interrompere in qualsiasi momento.",
+                q: "Posso disattivare il servizio quando voglio?",
+                a: "S\u00ec, senza penali. L'abbonamento \u00e8 mensile e puoi sospenderlo o riattivarlo in qualsiasi momento.",
               },
             ].map((faq, i) => (
               <AnimatedSection key={i} delay={i * 0.05}>
@@ -1634,7 +1634,7 @@ export default function Home() {
                     className="text-5xl sm:text-6xl lg:text-7xl"
                     style={{ color: "#F0C087" }}
                   >
-                    99€
+                    149€
                   </span>
                   <span
                     className="text-2xl sm:text-3xl"
